@@ -22,13 +22,13 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ELY-Open-Source/ElyOffice"><img src="https://raw.githubusercontent.com/ELY-Open-Source/.github/main/profile/assets/elyoffice.jpg" width="100%" alt="Ely Office"></a>
-      <br><b>Ely Office</b> &nbsp;<sub><code>Rust · GPUI</code> &nbsp;<!--stars:ELY-Open-Source/ElyOffice-->★&nbsp;1,983<!--/stars--></sub>
+      <br><b>Ely Office</b> &nbsp;<sub><code>Rust · GPUI</code> &nbsp;<!--stars:ELY-Open-Source/ElyOffice-->★&nbsp;2,004<!--/stars--></sub>
       <br><sub>Six offline desktop apps: documents, sheets, slides, PDF, Git, and Markdown. Opens Office files. No account, no cloud.</sub>
       <br><sub><a href="https://office.elygpui.com">office.elygpui.com</a> · <a href="https://github.com/ELY-Open-Source/ElyOffice/releases/latest">download</a> · <a href="https://github.com/ELY-Open-Source/ElyOffice">source</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ELY-Open-Source/ELYTerminal"><img src="https://raw.githubusercontent.com/ELY-Open-Source/.github/main/profile/assets/ely-terminal.jpg" width="100%" alt="ELY Terminal"></a>
-      <br><b>ELY Terminal</b> &nbsp;<sub><code>Rust · GPUI</code> &nbsp;<!--stars:ELY-Open-Source/ELYTerminal-->★&nbsp;521<!--/stars--></sub>
+      <br><b>ELY Terminal</b> &nbsp;<sub><code>Rust · GPUI</code> &nbsp;<!--stars:ELY-Open-Source/ELYTerminal-->★&nbsp;526<!--/stars--></sub>
       <br><sub>A terminal for macOS, Windows, and Linux. Sessions on the left, the terminal in the middle, Git or Files on the right.</sub>
       <br><sub><a href="https://github.com/ELY-Open-Source/ELYTerminal/releases/latest">download</a> · <a href="https://github.com/ELY-Open-Source/ELYTerminal">source</a></sub>
     </td>
@@ -50,13 +50,13 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/ELY-Open-Source/Kigi-CLI"><img src="https://raw.githubusercontent.com/ELY-Open-Source/.github/main/profile/assets/kigi.jpg" width="100%" alt="Kigi CLI"></a>
-      <br><b>Kigi CLI</b> &nbsp;<sub><code>Rust</code> &nbsp;<!--stars:ELY-Open-Source/Kigi-CLI-->★&nbsp;12<!--/stars--></sub>
+      <br><b>Kigi CLI</b> &nbsp;<sub><code>Rust</code> &nbsp;<!--stars:ELY-Open-Source/Kigi-CLI-->★&nbsp;13<!--/stars--></sub>
       <br><sub>A coding agent for the terminal. A planner turns a goal into a dependency graph; workers build nodes in parallel git worktrees; verifiers check each node.</sub>
       <br><sub><a href="https://kigicli.dev">kigicli.dev</a> · <a href="https://github.com/ELY-Open-Source/Kigi-CLI">source</a></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ELY-Open-Source/AgentCompany"><img src="https://raw.githubusercontent.com/ELY-Open-Source/.github/main/profile/assets/agent-company.jpg" width="100%" alt="Agent Company"></a>
-      <br><b>Agent Company</b> &nbsp;<sub><code>Electron</code> &nbsp;<!--stars:ELY-Open-Source/AgentCompany-->★&nbsp;9<!--/stars--></sub>
+      <br><b>Agent Company</b> &nbsp;<sub><code>Electron</code> &nbsp;<!--stars:ELY-Open-Source/AgentCompany-->★&nbsp;10<!--/stars--></sub>
       <br><sub>A desktop company of AI agents. Set a goal; a CEO agent builds departments, delegates, and reports back from a pixel office.</sub>
       <br><sub><a href="https://agent-company.dev">agent-company.dev</a> · <a href="https://github.com/ELY-Open-Source/AgentCompany/releases/latest">download</a> · <a href="https://github.com/ELY-Open-Source/AgentCompany">source</a></sub>
     </td>
@@ -70,7 +70,7 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ELY-Open-Source/Elysian"><img src="https://raw.githubusercontent.com/ELY-Open-Source/.github/main/profile/assets/elysian.jpg" width="100%" alt="Elysian"></a>
-      <br><b>Elysian</b> &nbsp;<sub><code>Python · MCP</code> &nbsp;<!--stars:ELY-Open-Source/Elysian-->★&nbsp;16<!--/stars--></sub>
+      <br><b>Elysian</b> &nbsp;<sub><code>Python · MCP</code> &nbsp;<!--stars:ELY-Open-Source/Elysian-->★&nbsp;17<!--/stars--></sub>
       <br><sub>A local memory store for AI. Every memory keeps who holds it, where it came from, when it was true, and who may read it.</sub>
       <br><sub><a href="https://github.com/ELY-Open-Source/Elysian">source</a></sub>
     </td>
@@ -85,17 +85,17 @@
     <tr><th align="left">Repository</th><th align="left">What it is</th><th align="left">Stack</th><th align="right">Stars</th></tr>
   </thead>
   <tbody>
-    <tr><td><a href="https://github.com/ELY-Open-Source/ElyOffice"><b>ElyOffice</b></a></td><td>Offline-first desktop office apps</td><td>Rust&nbsp;·&nbsp;GPUI</td><td align="right"><!--stars:ELY-Open-Source/ElyOffice-->★&nbsp;1,983<!--/stars--></td></tr>
-    <tr><td><a href="https://github.com/ELY-Open-Source/ELYTerminal"><b>ELYTerminal</b></a></td><td>A terminal on GPUI and Ely</td><td>Rust&nbsp;·&nbsp;GPUI</td><td align="right"><!--stars:ELY-Open-Source/ELYTerminal-->★&nbsp;521<!--/stars--></td></tr>
+    <tr><td><a href="https://github.com/ELY-Open-Source/ElyOffice"><b>ElyOffice</b></a></td><td>Offline-first desktop office apps</td><td>Rust&nbsp;·&nbsp;GPUI</td><td align="right"><!--stars:ELY-Open-Source/ElyOffice-->★&nbsp;2,004<!--/stars--></td></tr>
+    <tr><td><a href="https://github.com/ELY-Open-Source/ELYTerminal"><b>ELYTerminal</b></a></td><td>A terminal on GPUI and Ely</td><td>Rust&nbsp;·&nbsp;GPUI</td><td align="right"><!--stars:ELY-Open-Source/ELYTerminal-->★&nbsp;526<!--/stars--></td></tr>
     <tr><td><a href="https://github.com/ELY-Open-Source/Ely-GPUI-Components"><b>Ely-GPUI-Components</b></a></td><td>1,272 GPUI components, live in the browser</td><td>Rust&nbsp;·&nbsp;Wasm</td><td align="right"><!--stars:ELY-Open-Source/Ely-GPUI-Components-->★&nbsp;283<!--/stars--></td></tr>
     <tr><td><a href="https://github.com/ELY-Open-Source/CrychicUI"><b>CrychicUI</b></a></td><td>1,500 components in MyGo's own look</td><td>Go</td><td align="right"><!--stars:ELY-Open-Source/CrychicUI-->★&nbsp;72<!--/stars--></td></tr>
     <tr><td><a href="https://github.com/ELY-Open-Source/MujicaUI"><b>MujicaUI</b></a></td><td>Court-gothic components for MyGo</td><td>Go</td><td align="right"><!--stars:ELY-Open-Source/MujicaUI-->★&nbsp;29<!--/stars--></td></tr>
     <tr><td><a href="https://github.com/ELY-Open-Source/8bitMyGoUI"><b>8bitMyGoUI</b></a></td><td>16-bit pixel-art components</td><td>Go</td><td align="right"><!--stars:ELY-Open-Source/8bitMyGoUI-->★&nbsp;19<!--/stars--></td></tr>
     <tr><td><a href="https://github.com/ELY-Open-Source/ely-tea-party"><b>ely-tea-party</b></a></td><td>A terminal where coding agents come to tea</td><td>Rust&nbsp;·&nbsp;GPUI</td><td align="right"><!--stars:ELY-Open-Source/ely-tea-party-->★&nbsp;21<!--/stars--></td></tr>
-    <tr><td><a href="https://github.com/ELY-Open-Source/Elysian"><b>Elysian</b></a></td><td>Local memory for AI, scoped by who holds it</td><td>Python</td><td align="right"><!--stars:ELY-Open-Source/Elysian-->★&nbsp;16<!--/stars--></td></tr>
-    <tr><td><a href="https://github.com/ELY-Open-Source/Kigi-CLI"><b>Kigi-CLI</b></a></td><td>Graph-planned multi-agent coding CLI</td><td>Rust</td><td align="right"><!--stars:ELY-Open-Source/Kigi-CLI-->★&nbsp;12<!--/stars--></td></tr>
-    <tr><td><a href="https://github.com/ELY-Open-Source/AgentCompany"><b>AgentCompany</b></a></td><td>A company of AI agents on your desktop</td><td>TypeScript</td><td align="right"><!--stars:ELY-Open-Source/AgentCompany-->★&nbsp;9<!--/stars--></td></tr>
-    <tr><td><a href="https://github.com/ELY-Open-Source/OmaPhoto"><b>OmaPhoto</b></a></td><td>Layered photo editor for Linux</td><td>C++&nbsp;·&nbsp;Qt</td><td align="right"><!--stars:ELY-Open-Source/OmaPhoto-->★&nbsp;5<!--/stars--></td></tr>
+    <tr><td><a href="https://github.com/ELY-Open-Source/Elysian"><b>Elysian</b></a></td><td>Local memory for AI, scoped by who holds it</td><td>Python</td><td align="right"><!--stars:ELY-Open-Source/Elysian-->★&nbsp;17<!--/stars--></td></tr>
+    <tr><td><a href="https://github.com/ELY-Open-Source/Kigi-CLI"><b>Kigi-CLI</b></a></td><td>Graph-planned multi-agent coding CLI</td><td>Rust</td><td align="right"><!--stars:ELY-Open-Source/Kigi-CLI-->★&nbsp;13<!--/stars--></td></tr>
+    <tr><td><a href="https://github.com/ELY-Open-Source/AgentCompany"><b>AgentCompany</b></a></td><td>A company of AI agents on your desktop</td><td>TypeScript</td><td align="right"><!--stars:ELY-Open-Source/AgentCompany-->★&nbsp;10<!--/stars--></td></tr>
+    <tr><td><a href="https://github.com/ELY-Open-Source/OmaPhoto"><b>OmaPhoto</b></a></td><td>Layered photo editor for Linux</td><td>C++&nbsp;·&nbsp;Qt</td><td align="right"><!--stars:ELY-Open-Source/OmaPhoto-->★&nbsp;6<!--/stars--></td></tr>
     <tr><td><a href="https://github.com/ELY-Open-Source/Ely-GPUI-Showcases"><b>Ely-GPUI-Showcases</b></a></td><td>Apps built with Ely GPUI, and how to add yours</td><td>JavaScript</td><td align="right"><!--stars:ELY-Open-Source/Ely-GPUI-Showcases-->★&nbsp;1<!--/stars--></td></tr>
     <tr><td><a href="https://github.com/ELY-Open-Source/homebrew-tap"><b>homebrew-tap</b></a></td><td>Homebrew casks for ELY apps</td><td>Ruby</td><td align="right"></td></tr>
     <tr><td><a href="https://github.com/ELY-Open-Source/gpui-pre-windows"><b>gpui-pre-windows</b></a><br><a href="https://github.com/ELY-Open-Source/gpui-pre-macos"><b>gpui-pre-macos</b></a><br><a href="https://github.com/ELY-Open-Source/gpui-pre-linux"><b>gpui-pre-linux</b></a></td><td>gpui-pre 0.3.8 with ELY Terminal's platform fixes</td><td>Rust</td><td align="right"></td></tr>
