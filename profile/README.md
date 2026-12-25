@@ -66,7 +66,7 @@
       <a href="https://github.com/orgs/ELY-Open-Source/repositories?language=go"><img src="https://raw.githubusercontent.com/ELY-Open-Source/.github/main/profile/assets/mygo-ui.jpg" width="100%" alt="MyGo UI"></a>
       <br><b>MyGo UI</b> &nbsp;<sub><code>Go · Wasm</code></sub>
       <br><sub>Three component sets for MyGo native Go UI: court-gothic Mujica, 1,500-piece Crychic, and 16-bit pixel 8bit.</sub>
-      <br><sub><a href="https://github.com/ELY-Open-Source/MujicaUI">Mujica</a> <!--stars:ELY-Open-Source/MujicaUI-->★&nbsp;31<!--/stars--> · <a href="https://github.com/ELY-Open-Source/CrychicUI">Crychic</a> <!--stars:ELY-Open-Source/CrychicUI-->★&nbsp;84<!--/stars--> · <a href="https://github.com/ELY-Open-Source/8bitMyGoUI">8bit</a> <!--stars:ELY-Open-Source/8bitMyGoUI-->★&nbsp;22<!--/stars--></sub>
+      <br><sub><a href="https://github.com/ELY-Open-Source/MujicaUI">Mujica</a> <!--stars:ELY-Open-Source/MujicaUI-->★&nbsp;31<!--/stars--> · <a href="https://github.com/ELY-Open-Source/CrychicUI">Crychic</a> <!--stars:ELY-Open-Source/CrychicUI-->★&nbsp;85<!--/stars--> · <a href="https://github.com/ELY-Open-Source/8bitMyGoUI">8bit</a> <!--stars:ELY-Open-Source/8bitMyGoUI-->★&nbsp;22<!--/stars--></sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/ELY-Open-Source/Elysian"><img src="https://raw.githubusercontent.com/ELY-Open-Source/.github/main/profile/assets/elysian.jpg" width="100%" alt="Elysian"></a>
@@ -88,7 +88,7 @@
     <tr><td><a href="https://github.com/ELY-Open-Source/ElyOffice"><b>ElyOffice</b></a></td><td>Offline-first desktop office apps</td><td>Rust&nbsp;·&nbsp;GPUI</td><td align="right"><!--stars:ELY-Open-Source/ElyOffice-->★&nbsp;2,212<!--/stars--></td></tr>
     <tr><td><a href="https://github.com/ELY-Open-Source/ELYTerminal"><b>ELYTerminal</b></a></td><td>A terminal on GPUI and Ely</td><td>Rust&nbsp;·&nbsp;GPUI</td><td align="right"><!--stars:ELY-Open-Source/ELYTerminal-->★&nbsp;556<!--/stars--></td></tr>
     <tr><td><a href="https://github.com/ELY-Open-Source/Ely-GPUI-Components"><b>Ely-GPUI-Components</b></a></td><td>1,272 GPUI components, live in the browser</td><td>Rust&nbsp;·&nbsp;Wasm</td><td align="right"><!--stars:ELY-Open-Source/Ely-GPUI-Components-->★&nbsp;316<!--/stars--></td></tr>
-    <tr><td><a href="https://github.com/ELY-Open-Source/CrychicUI"><b>CrychicUI</b></a></td><td>1,500 components in MyGo's own look</td><td>Go</td><td align="right"><!--stars:ELY-Open-Source/CrychicUI-->★&nbsp;84<!--/stars--></td></tr>
+    <tr><td><a href="https://github.com/ELY-Open-Source/CrychicUI"><b>CrychicUI</b></a></td><td>1,500 components in MyGo's own look</td><td>Go</td><td align="right"><!--stars:ELY-Open-Source/CrychicUI-->★&nbsp;85<!--/stars--></td></tr>
     <tr><td><a href="https://github.com/ELY-Open-Source/MujicaUI"><b>MujicaUI</b></a></td><td>Court-gothic components for MyGo</td><td>Go</td><td align="right"><!--stars:ELY-Open-Source/MujicaUI-->★&nbsp;31<!--/stars--></td></tr>
     <tr><td><a href="https://github.com/ELY-Open-Source/8bitMyGoUI"><b>8bitMyGoUI</b></a></td><td>16-bit pixel-art components</td><td>Go</td><td align="right"><!--stars:ELY-Open-Source/8bitMyGoUI-->★&nbsp;22<!--/stars--></td></tr>
     <tr><td><a href="https://github.com/ELY-Open-Source/ely-tea-party"><b>ely-tea-party</b></a></td><td>A terminal where coding agents come to tea</td><td>Rust&nbsp;·&nbsp;GPUI</td><td align="right"><!--stars:ELY-Open-Source/ely-tea-party-->★&nbsp;20<!--/stars--></td></tr>
